@@ -7,3 +7,5 @@ Before you decide that I should be forcibly relocated to a padded cubicle I'd li
 However, I'm a firm believer that the best way to learn how algorithms work is to _use_ them. If I were to implement my library in C++, reading about it would be laboriously interrupted with downloading and compiling code. Much better then for the code to be run directly in the browser and, for better or for worse, that means JavaScript.<br>
 As a complete newcomer to the language I have more or less followed the advice that Douglas Crockford gives in his book _JavaScript: The Good Parts_, but as a dyed-in-the-wool C++ programmer I'm reasonably certain that some of my design choices will be far from idiomatic.
 One piece of advice that was not so hard to take to heart was to avoid polluting the global environment with objects and functions by instead creating a single global object and subsequently making everything a member of it; in deference to al-Khwarizmi I have named mine ak.
+
+You can follow my progress at [www.thusspakeak.com](www.thusspakeak.com) and find documentation for the code [here](https://www.thusspakeak.com/contents.html#Library).
